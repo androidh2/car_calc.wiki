@@ -7,3 +7,4 @@
     var literalString2 = `文字列  
     リテラル ${test}`; // ES6  
 ## 展開演算子
+## for ~ of 命令
