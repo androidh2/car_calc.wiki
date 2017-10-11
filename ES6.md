@@ -6,3 +6,4 @@
     var literalString1 = '文字列\nリテラル ' + test; // 従来の方法  
     var literalString2 = `文字列  
     リテラル ${test}`; // ES6  
+## 展開演算子
