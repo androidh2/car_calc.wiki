@@ -1,4 +1,4 @@
 # 準備
-## node --version
+## node -v
 * nodeバージョンの確認
-* ES6はv???以上
+* ES6はversion8以上
