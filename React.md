@@ -11,7 +11,7 @@
 * my-appというプロジェクトを生成
 ## $cd my-app
 ## $npm start
-
+* 開発環境での動作確認
 ## $npm run build
 * ビルドコマンド
 * 生成されたbuildフォルダをダウンロード
