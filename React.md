@@ -4,7 +4,7 @@
 * ES6はversion8以上
 ## $nvm install 8
 ## $nvm use 8
-## $nvm alias default v 8.1.3
+## $nvm alias default v8.1.3
 * デフォルトバージョンの切り替え
 ## $npm install -g create-react-app
 ## $create-react-app my-app
