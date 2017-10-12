@@ -9,3 +9,5 @@
 ## $npm install -g create-react-app
 ## $create-react-app my-app
 * my-appというプロジェクトを生成
+## $cd my-app
+## $npm start
