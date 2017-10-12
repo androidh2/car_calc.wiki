@@ -25,3 +25,28 @@
 * 直接修正せず、setStateを使う。（状態が変わったことをReactが分かるように。）
 * stateの更新は非同期になるかも知れない。
 * prevStateは確実に一つ前の状態。
+## thisの扱い
+* JSXではデフォルトでクラスメソッド上ではthisはバインドされない
+###
+	onClickButton(e){
+	  console.log(this); // 出力：null 
+	}
+
+	render(){
+	  return(
+	    <button onClick={this.onClickButton}>
+	      実行ボタン
+	    </button>
+	  );
+	}
+* アロー関数で記述すればOK
+###
+	onClickButton = (e) => {
+	  console.log(this);
+	}
+* または、コンストラクタでbind
+###
+	constructor(props) {
+	  super(props);
+	  this.onClickButton = this.onClickButton.bind(this);
+	}
