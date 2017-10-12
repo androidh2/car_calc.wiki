@@ -4,3 +4,5 @@
 * ES6はversion8以上
 ## nvm install 8
 ## nvm use 8
+## nvm alias default v 8.1.3
+* デフォルトバージョンの切り替え
