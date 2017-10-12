@@ -11,3 +11,6 @@
 * my-appというプロジェクトを生成
 ## $cd my-app
 ## $npm start
+
+## $npm run build
+* ビルドコマンド
