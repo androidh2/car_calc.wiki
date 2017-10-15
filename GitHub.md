@@ -6,3 +6,7 @@
 ## $ git remote add origin https://github.com/ユーザ名/リポジトリ名.git
 ## $ git push -u origin master
 * Localのリポジトリで一度コミット済みの状態で行う。
+
+### 機能について
+## Insights -> Network
+* ブランチやコミットの状況を視覚的に確認できる。
