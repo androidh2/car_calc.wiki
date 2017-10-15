@@ -1,4 +1,4 @@
-### 初期設定
+# 初期設定
 * LocalのリポジトリをGitHubのリポジトリに登録して使い始める場合
 ## New Repository
 * Initialize しない（.gitignore も license も **None**）
@@ -7,7 +7,7 @@
 ## $ git push -u origin master
 * Localのリポジトリで一度コミット済みの状態で行う。
 
-### 機能について
+# 機能について
 ## Insights -> Network
 * ブランチやコミットの状況を視覚的に確認できる。
 ## Issues
