@@ -10,6 +10,7 @@
 * 表示されたコードをコピー
 * bashに戻って、上記をペースト
 ## cd my-app
+* firebase init の準備
 ## firebase init
 * Hosting（必要に応じて、Dabase等も）を選択
 * デフォルトプロジェクトに、作成しておいたプロジェクトを指定
