@@ -11,5 +11,9 @@
 * bashに戻って、上記をペースト
 ## cd my-app
 ## firebase init
+* Hosting（必要に応じて、Dabase等も）を選択
+* デフォルトプロジェクトに、作成しておいたプロジェクトを指定
+* 公開ディレクトリは、buildフォルダを指定
+* index.htmlのrewrite確認は**No**
 
 
