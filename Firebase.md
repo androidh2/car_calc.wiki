@@ -1,21 +1,21 @@
 # デプロイ
-## npm run build
+## $npm run build
 * buildフォルダが作成される
 ## Firebase Console でプロジェクトを作成しておく
-## npm install -g firebase-tools
-## firebase login --no-localhost
+## $npm install -g firebase-tools
+## $firebase login --no-localhost
 * Cloud9の場合はオプション（--no-localhost）指定
 * 表示されたURLを開く
 * Firebaseのアカウントを選択
 * 表示されたコードをコピー
 * bashに戻って、上記をペースト
-## cd my-app
+## $cd my-app
 * firebase init の準備
-## firebase init
+## $firebase init
 * Hosting（必要に応じて、Dabase等も）を選択
 * デフォルトプロジェクトに、作成しておいたプロジェクトを指定
 * 公開ディレクトリは、buildフォルダを指定
 * index.htmlのrewrite確認は**No**
-## firebase deploy
+## $firebase deploy
 
 
