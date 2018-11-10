@@ -1,3 +1,16 @@
+# メンテナンス
+## $npm list xxx
+* Package-lock.json 内にある「xxx」の現バージョンではsecurity vulnerabilityがあると指摘された場合
+* 「xxx」が Package.json 内のどれが依存しているか調べたいときに使う。
+
+## $npm outdated
+* バージョンが最新ではない、パッケージを確認できる。
+
+## $npm update yyy
+* パッケージ「yyy」のバージョンを更新する。
+* （Package.json でバージョンが固定されていたので、書き換えてから実行した。）
+* Package-lock.json 内の依存先も自動的に更新された。
+
 # 準備
 ## $node -v
 * Node.js バージョンの確認
