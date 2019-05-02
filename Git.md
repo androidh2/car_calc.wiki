@@ -1,3 +1,6 @@
+# よく使う
+## git checkout -b <ブランチ名>
+* 途中からBranchを変更する
 # 初期設定
 ## $git config -l
 * Gitの環境設定を確認
