@@ -12,6 +12,10 @@
 * （Package.json でバージョンが固定されていたので、書き換えてから実行した。）
 * Package-lock.json 内の依存先も自動的に更新された。
 
+## $npm check-updates
+* 使ったことないけど、package.json を更新してくれるらしい。
+* これをやった後に、npm update すると便利らしい。
+
 # 準備
 ## $node -v
 * Node.js バージョンの確認
