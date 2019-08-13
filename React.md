@@ -1,4 +1,5 @@
 # メンテナンス
+* まず作業フォルダに移動（my-app）
 ## $npm list xxx
 * Package-lock.json 内にある「xxx」の現バージョンではsecurity vulnerabilityがあると指摘された場合
 * 「xxx」が Package.json 内のどれが依存しているか調べたいときに使う。
