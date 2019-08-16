@@ -3,13 +3,23 @@
 ## $git add <ファイル名>
 ## $git add .
 ## $git commit -m "<コメント>"
+## $git commit --amend
+* 直前のコミットメッセージを修正
 ## $git commit
 * nanoの終了：ctrl+X -> Enter
-* viの終了：Esc -> :wq
+* viの保存＆終了：Esc -> :wq
 ## $git diff
 * 変更したファイルの差分を確認
 ## $git diff --cached
 * ステージングエリアに追加した後に差分を確認したい場合
+## $git branch
+* ローカルブランチを確認する
+## $git branch -r
+* リモートブランチを確認する
+## $git branch -a
+* ローカル＆リモートブランチを確認する
+## $git branch <ブランチ名>
+* ブランチを作成する
 ## $git checkout <ファイル名>
 * ファイルの内容を変更前の状態に戻す
 * 変更直後でステージングエリアに追加する前であれば使用可能
@@ -18,6 +28,10 @@
 * 途中からBranchを変更する
 ## $git merge <ブランチ名>
 * メインとなるブランチをcheckoutしてから、合流させたいブランチ名を指定する。
+## $git fetch
+* リモートからデータ取得するだけ
+## $git pull
+* $git fetch + $git merge origin/<ブランチ名>
 # 初期設定
 ## $git config -l
 * Gitの環境設定を確認
