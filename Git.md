@@ -20,6 +20,8 @@
 ## $git rm --cached
 * ステージングエリアから削除
 * ファイルは削除されず、追跡対象外になる
+## $git mv file_from file_to
+* ファイル名の変更
 ## $git branch
 * ローカルブランチを確認する
 ## $git branch -r
