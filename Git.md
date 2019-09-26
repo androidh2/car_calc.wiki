@@ -47,6 +47,8 @@
 * ファイルは削除されず、追跡対象外になる
 ## $git mv file_from file_to
 * ファイル名の変更
+## $git log --pretty=format:"%h %s" --graph
+* ブランチやマージの歴史をアスキーグラフで表示
 
 # 初期設定
 ## $git config -l
