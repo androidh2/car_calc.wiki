@@ -62,6 +62,8 @@
 * Gitの環境設定を確認
 ## $git config --global user.name "<ユーザ名>"
 ## $git config --global user.email "<メールアドレス>"
+## $git config --global core.quotepath false
+* 日本語対応
 ## $git config --global color.ui true
 * 出力メッセージの色分け設定
 ## $pwd
