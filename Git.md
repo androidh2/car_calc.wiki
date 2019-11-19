@@ -28,6 +28,8 @@
 * ファイルの内容を変更前の状態に戻す
 * 変更直後でステージングエリアに追加する前であれば使用可能
 * 新規ファイルには使用できない。（１回はステージングエリアに追加する必要がある。）
+## $git checkout .
+* すべてのファイルを変更前の状態に戻す
 ## $git checkout -b <ブランチ名>
 * 途中からBranchを変更する
 ## $git merge <ブランチ名>
@@ -49,6 +51,11 @@
 * ファイル名の変更
 ## $git log --pretty=format:"%h %s" --graph
 * ブランチやマージの歴史をアスキーグラフで表示
+## $git stash
+* コミットしたくない変更を一時退避
+## $git stash list
+## $git stash apply [stash@{0}]
+## $git stash drop stash@{0}
 
 # 初期設定
 ## $git config -l
