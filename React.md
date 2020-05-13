@@ -30,6 +30,10 @@
 ## $cd my-app
 ## $npm start
 * 開発環境での動作確認
+## $npm ci / npm install
+* npm startが失敗した場合に実行。
+* 開発環境を移行等してnode_modules等が存在しないことが理由。
+* このコマンドによりpackage-lock.json から依存関係がインストールされる。
 ## $npm run build
 * ビルドコマンド
 * 生成されたbuildフォルダをダウンロード
