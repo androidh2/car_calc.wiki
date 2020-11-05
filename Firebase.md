@@ -16,6 +16,7 @@
 * デフォルトプロジェクトに、作成しておいたプロジェクトを指定
 * 公開ディレクトリは、buildフォルダを指定
 * index.htmlのrewrite確認は**No**
+* その他の確認も**No**
 ## $firebase deploy
 
 
