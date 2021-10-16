@@ -13,10 +13,14 @@
 * firebase init の準備
 ## $firebase init
 * Hosting（必要に応じて、Dabase等も）を選択
+> Hosting: Configure files for Firebase Hosting and (optionally) set up GitHub Action deploys
 * デフォルトプロジェクトに、作成しておいたプロジェクトを指定
 * 公開ディレクトリは、buildフォルダを指定
+> public
 * index.htmlのrewrite確認は**No**
+> N
 * その他の確認も**No**
+> N
 ## $firebase deploy
 
 
