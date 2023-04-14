@@ -23,7 +23,7 @@
   > N  
   > N  
 ## $firebase deploy
-
-
+## Ctrl+Shift+R
+* ブラウザのハード再読み込み
 
 ***
